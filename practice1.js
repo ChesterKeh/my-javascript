@@ -9,7 +9,15 @@ reverseString("JavaScript") should return "tpircSavaJ"
 */
 
 // Your code here
+// function reverseString(str) {
+//     // TODO: Implement this function
+    
+// }
+
 function reverseString(str) {
     // TODO: Implement this function
-    if str = 
+if (str >= 0){
+    
+}
+    
 }

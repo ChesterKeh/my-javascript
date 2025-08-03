@@ -16,7 +16,6 @@ reverseString("JavaScript") should return "tpircSavaJ"
 */
 function reverseString(str) {
   // TODO: Implement this function
-  
 }
 
 // Question 2: Array Sum
